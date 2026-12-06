@@ -1,11 +1,11 @@
 :root {
   /* Base crème + cacao profond (texte, boutons) + caramel (accents) */
-  --creme: #fbf5ec;
-  --sable: #f3e9da;
-  --cacao: #2a1a14;
-  --cacao-soft: #5a4338;
-  --caramel: #8f5636;
-  --line: rgba(42, 26, 20, 0.16);
+  --creme: #fffaf2;
+  --sable: #e9d9c3;
+  --cacao: #1e110c;
+  --cacao-soft: #3a261d;
+  --caramel: #7a4222;
+  --line: rgba(30, 17, 12, 0.32);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
