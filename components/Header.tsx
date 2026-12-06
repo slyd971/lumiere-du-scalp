@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { bookingUrl, brand, navLinks } from "@/content/site";
 
@@ -19,7 +20,8 @@ export function Header() {
     <header className="site-header">
       <div className="site-header-bar">
         <a className="site-header-brand" href="/" aria-label={`${brand.name} — accueil`}>
-          {brand.name}
+          <Image src="/assets/logo-mark.png" alt="" width={36} height={52} priority />
+          <span>{brand.name}</span>
         </a>
 
         <nav className="site-header-nav" aria-label="Navigation principale">

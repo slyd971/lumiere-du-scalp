@@ -135,7 +135,11 @@ section { padding: clamp(3.5rem, 8vw, 7rem) clamp(1.5rem, 6vw, 5rem); }
   color: var(--cacao);
   text-decoration: none;
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
 }
+.site-header-brand img { height: 40px; width: auto; }
 .site-header-nav { display: flex; align-items: center; gap: 2rem; }
 .site-header-nav a {
   color: var(--cacao);
