@@ -24,8 +24,8 @@ export const socialLinks = {
     label: "Instagram — @lescalp.media",
   },
   tiktok: {
-    url: "https://www.tiktok.com/@chloe.trichologue",
-    label: "TikTok — @chloe.trichologue",
+    url: "https://www.tiktok.com/@_blackshy",
+    label: "TikTok — @_blackshy",
   },
 };
 

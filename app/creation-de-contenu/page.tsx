@@ -53,7 +53,7 @@ export default function CreationDeContenu() {
                 </a>
                 <a className="btn ghost" href={socialLinks.tiktok.url} target="_blank" rel="noopener noreferrer">
                   <TiktokIcon />
-                  @chloe.trichologue
+                  @_blackshy
                   <span className="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
