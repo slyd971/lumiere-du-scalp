@@ -410,3 +410,7 @@ footer { background: var(--sable-deep); color: var(--cacao); border-top: 1px sol
 }
 
 .contact-photo { max-width: 360px; width: 100%; justify-self: center; }
+
+.contact-classic { max-width: 44rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.contact-classic .contact-sub { margin-left: auto; margin-right: auto; }
+.contact-classic .contact-links { justify-content: center; }
