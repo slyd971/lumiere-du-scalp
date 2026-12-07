@@ -422,3 +422,4 @@ footer { background: var(--sable-deep); color: var(--cacao); border-top: 1px sol
 .hero-centered .hero-ctas { justify-content: center; }
 .hero-centered h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 600; line-height: 1; margin: 1rem 0 1.4rem; }
 .hero-centered .hero-sub { text-align: center; }
+.hero-logo { width: min(460px, 80vw); height: auto; margin-bottom: 2rem; }

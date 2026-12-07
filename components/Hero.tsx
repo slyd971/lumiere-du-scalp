@@ -5,9 +5,16 @@ export function Hero() {
   return (
     <section className="hero" id="top">
       <div className="wrap hero-centered">
-        <Image src="/assets/logo-mark.png" alt="" width={90} height={134} priority className="hero-mark" />
-        <span className="eyebrow">{hero.eyebrow}</span>
-        <h1 className="display">{brand.name}</h1>
+        <h1 className="sr-only">{brand.name} — {hero.eyebrow}</h1>
+        <Image
+          src={brand.logo.src}
+          alt={`${brand.name}, ${hero.eyebrow.toLowerCase()}`}
+          width={brand.logo.width}
+          height={brand.logo.height}
+          priority
+          sizes="(max-width: 860px) 80vw, 460px"
+          className="hero-logo"
+        />
         <p className="hero-sub">{hero.description}</p>
         <div className="hero-ctas">
           {hero.ctas.map((cta) => (
