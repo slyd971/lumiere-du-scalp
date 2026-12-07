@@ -130,7 +130,7 @@ export const contact = {
   eyebrow: "Retrouvez-moi",
   title: "Lumière du scalp",
   description:
-    "Conseils, explications et coulisses du métier : suivez Chloé sur les réseaux, ou réservez votre bilan capillaire en ligne.",
+    "Une question ou une envie de prendre rendez-vous ? Écrivez à Chloé sur WhatsApp, ou réservez directement votre bilan capillaire en ligne.",
 };
 
 export const creator = {
