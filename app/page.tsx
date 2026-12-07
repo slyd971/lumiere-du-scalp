@@ -14,9 +14,9 @@ export default function Home() {
       <Header />
       <main id="main-content">
         <Hero />
+        <Bio />
         <Trichology />
         <Concerns />
-        <Bio />
         <Services />
         <Testimonials />
         <Contact />
