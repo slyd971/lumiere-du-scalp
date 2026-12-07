@@ -33,7 +33,6 @@ export const hero = {
   eyebrow: "Institut de trichologie",
   description:
     "Experte en santé du cuir chevelu, Chloé analyse l'origine de votre problématique capillaire et vous remet un plan d'action personnalisé.",
-  image: { src: "/assets/hero.jpg", alt: "Analyse du cuir chevelu avec une caméra de trichologie" },
   ctas: [
     { label: "Réserver mon bilan", href: bookingUrl, variant: "primary", external: true },
     { label: "Voir les prestations", href: "#prestations", variant: "ghost", external: false },

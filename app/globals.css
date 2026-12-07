@@ -414,3 +414,11 @@ footer { background: var(--sable-deep); color: var(--cacao); border-top: 1px sol
 .contact-classic { max-width: 44rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .contact-classic .contact-sub { margin-left: auto; margin-right: auto; }
 .contact-classic .contact-links { justify-content: center; }
+
+.hero-centered { display: flex; flex-direction: column; align-items: center; text-align: center; min-height: calc(100svh - 14rem); justify-content: center; }
+.hero-mark { height: auto; width: 72px; margin-bottom: 1.6rem; }
+.hero-centered .hero-text, .hero-centered h1 { margin-left: auto; margin-right: auto; }
+.hero-centered .hero-sub { margin-left: auto; margin-right: auto; }
+.hero-centered .hero-ctas { justify-content: center; }
+.hero-centered h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 600; line-height: 1; margin: 1rem 0 1.4rem; }
+.hero-centered .hero-sub { text-align: center; }
