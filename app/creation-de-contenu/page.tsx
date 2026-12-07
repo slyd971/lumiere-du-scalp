@@ -10,6 +10,23 @@ export const metadata: Metadata = {
   description:
     "Chloé, créatrice de contenu beauté, capillaire et lifestyle : cheveux texturés, trichologie, tests produits et collaborations avec des marques.",
   alternates: { canonical: "/creation-de-contenu" },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: "/creation-de-contenu",
+    siteName: "Lumière du scalp",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Lumière du scalp — Institut de trichologie" }],
+    title: "Création de contenu · Lumière du scalp",
+    description:
+      "Chloé, créatrice de contenu beauté, capillaire et lifestyle : cheveux texturés, trichologie, tests produits et collaborations avec des marques.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/opengraph-image"],
+    title: "Création de contenu · Lumière du scalp",
+    description:
+      "Chloé, créatrice de contenu beauté, capillaire et lifestyle : cheveux texturés, trichologie, tests produits et collaborations avec des marques.",
+  },
 };
 
 export default function CreationDeContenu() {
