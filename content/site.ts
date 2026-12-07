@@ -152,8 +152,8 @@ export const creator = {
 // Utilisé à la fois par le header (desktop + mobile) et le footer.
 // Liens absolus (/#…) pour fonctionner aussi depuis la page création de contenu.
 export const navLinks = [
-  { label: "Parcours", href: "/#parcours" },
   { label: "Trichologie", href: "/#trichologie" },
+  { label: "Parcours", href: "/#parcours" },
   { label: "Prestations", href: "/#prestations" },
   { label: "Contact", href: "/#contact" },
 ];
