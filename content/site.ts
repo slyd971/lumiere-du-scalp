@@ -136,7 +136,6 @@ export const contact = {
 export const creator = {
   eyebrow: "Création de contenu",
   title: "Chloé, créatrice de contenu beauté, capillaire & lifestyle",
-  banner: { src: "/assets/creation-banner.jpg", alt: "Trois femmes portant des tresses, de profil" },
   pillars: ["Beauté", "Cheveux texturés", "Lifestyle", "Trichologie"],
   paragraphs: [
     "Je suis Chloé, créatrice de contenu spécialisée dans l'univers de la beauté, des cheveux texturés et du lifestyle.",

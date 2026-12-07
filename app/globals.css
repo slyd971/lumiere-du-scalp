@@ -367,8 +367,7 @@ footer { background: var(--sable-deep); color: var(--cacao); border-top: 1px sol
 .footer-bottom p { margin: 0; }
 
 /* ---------- Page création de contenu ---------- */
-.creator-banner { position: relative; height: clamp(14rem, 38vw, 24rem); margin-top: 3.9rem; background: var(--sable); }
-.creator-body { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+.creator-body { padding-top: clamp(6.5rem, 12vw, 9rem); }
 .creator-wrap { max-width: 46rem; }
 .back-link {
   display: inline-block;

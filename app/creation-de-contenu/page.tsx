@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { InstagramIcon, TiktokIcon } from "@/components/icons";
@@ -34,10 +33,6 @@ export default function CreationDeContenu() {
     <>
       <Header />
       <main id="main-content" className="creator">
-        <div className="creator-banner">
-          <Image src={creator.banner.src} alt={creator.banner.alt} fill priority sizes="100vw" style={{ objectFit: "cover", objectPosition: "50% 30%" }} />
-        </div>
-
         <section className="creator-body">
           <div className="wrap creator-wrap">
             <a className="back-link" href={creator.back.href}>
