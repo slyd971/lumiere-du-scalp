@@ -1,5 +1,5 @@
 import { brand, footer, navLinks, socialLinks } from "@/content/site";
-import { InstagramIcon, TiktokIcon } from "./icons";
+import { InstagramIcon, TiktokIcon, WhatsappIcon } from "./icons";
 
 export function Footer() {
   return (
@@ -20,6 +20,15 @@ export function Footer() {
         </nav>
 
         <div className="footer-social">
+          <a
+            href={socialLinks.whatsapp.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${socialLinks.whatsapp.label} (nouvel onglet)`}
+            title={socialLinks.whatsapp.label}
+          >
+            <WhatsappIcon />
+          </a>
           <a
             href={socialLinks.instagram.url}
             target="_blank"

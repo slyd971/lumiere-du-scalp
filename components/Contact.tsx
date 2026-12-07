@@ -1,5 +1,5 @@
 import { bookingUrl, contact, socialLinks } from "@/content/site";
-import { InstagramIcon, TiktokIcon } from "./icons";
+import { InstagramIcon, TiktokIcon, WhatsappIcon } from "./icons";
 
 export function Contact() {
   return (
@@ -11,6 +11,11 @@ export function Contact() {
         <div className="contact-links">
           <a className="btn primary" href={bookingUrl} target="_blank" rel="noopener noreferrer">
             Réserver mon bilan
+            <span className="sr-only"> (nouvel onglet)</span>
+          </a>
+          <a className="btn ghost" href={socialLinks.whatsapp.url} target="_blank" rel="noopener noreferrer">
+            <WhatsappIcon />
+            WhatsApp
             <span className="sr-only"> (nouvel onglet)</span>
           </a>
           <a className="btn ghost" href={socialLinks.instagram.url} target="_blank" rel="noopener noreferrer">

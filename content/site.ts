@@ -23,6 +23,10 @@ export const socialLinks = {
     url: "https://www.instagram.com/lescalp.media/",
     label: "Instagram — @lescalp.media",
   },
+  whatsapp: {
+    url: "https://wa.me/33650350544",
+    label: "WhatsApp — prendre rendez-vous",
+  },
   tiktok: {
     url: "https://www.tiktok.com/@_blackshy",
     label: "TikTok — @_blackshy",
