@@ -1,5 +1,5 @@
 import { bookingUrl, contact, socialLinks } from "@/content/site";
-import { InstagramIcon, WhatsappIcon } from "./icons";
+import { WhatsappIcon } from "./icons";
 
 export function Contact() {
   return (
@@ -16,11 +16,6 @@ export function Contact() {
           <a className="btn ghost" href={socialLinks.whatsapp.url} target="_blank" rel="noopener noreferrer">
             <WhatsappIcon />
             WhatsApp
-            <span className="sr-only"> (nouvel onglet)</span>
-          </a>
-          <a className="btn ghost" href={socialLinks.instagram.url} target="_blank" rel="noopener noreferrer">
-            <InstagramIcon />
-            @lescalp.media
             <span className="sr-only"> (nouvel onglet)</span>
           </a>
         </div>
